@@ -1,0 +1,6 @@
+Date,Currency,Entry Price,Exit Price,Quantity,Side,Pattern,Profit,Loss,Total
+2025-01-01,NGN,450,470,2,long,Breakout,40000,0,40000
+2025-01-02,NGN,500,480,1,short,Reversal,0,20000,-20000
+2025-01-03,NGN,410,425,3,long,Trend,45000,0,45000
+2025-01-04,NGN,520,510,2,short,MeanRevert,0,20000,-20000
+2025-01-05,NGN,460,475,2,long,Breakout,30000,0,30000

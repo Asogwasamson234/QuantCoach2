@@ -1,0 +1,6 @@
+date,symbol,side,entry_price,exit_price,quantity,notes
+2025-12-01,AAPL,long,170.0,175.0,10,"Confident setup, followed rulebook"
+2025-12-02,TSLA,short,210.0,205.0,5,"Impatient, took small size"
+2025-12-03,MSFT,long,330.0,320.0,8,"Revenge after loss, increased size"
+2025-12-04,AAPL,long,172.0,180.0,12,"Good setup, calm"
+2025-12-05,TSLA,long,200.0,195.0,6,"Emotional, fear-driven entry"

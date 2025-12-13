@@ -1,0 +1,6 @@
+date,symbol,currency,side,timeframe,entry_price,exit_price,quantity,pattern,reason_entry,reason_exit,emotion_entry,emotion_exit,description,notes
+2025-12-01,AAPL,USD,long,1h,170.0,175.0,10,RSI_oversold,"Price hit 50-MA support, RSI < 30","RSI reached 70, took profit","Confident","Satisfied","Classic oversold reversal bounce","Followed rulebook exactly. Great risk-reward."
+2025-12-02,TSLA,USD,short,15m,210.0,205.0,5,breakout_down,"Close below key support, volume spike","Stopped out early","Impatient","Frustrated","Support break verification trade","Size was small due to hesitation."
+2025-12-03,MSFT,USD,long,1h,330.0,320.0,8,double_bottom,"Double bottom at 325 level","Stopped out, broke support","Emotional","Angry","Revenge trade after TSLA loss","Increased size - bad decision."
+2025-12-04,AAPL,USD,long,4h,172.0,180.0,12,breakout_up,"Volume surge on breakout above 172","Profit target hit at 180","Calm","Pleased","Clean bullish breakout setup","Excellent discipline. Full position held."
+2025-12-05,TSLA,USD,long,1h,200.0,195.0,6,,,"Stopped out at 195","Fearful","Disappointed","Impulsive entry without setup","No clear pattern. Emotional trade."

@@ -1,0 +1,217 @@
+{
+  "timestamp": "2025-12-09 21:33:22.157044",
+  "sample": {
+    "label": "Sample Journal",
+    "file": "c:\\Users\\hp\\Documents\\Projects\\QuantCoach\\data\\sample_journals\\sample_journal.csv",
+    "trade_count": 5,
+    "date_range": {
+      "start": "2025-12-01 00:00:00",
+      "end": "2025-12-05 00:00:00"
+    },
+    "performance": {
+      "total_pnl": 61.0,
+      "total_trades": 5,
+      "win_rate": 0.6,
+      "avg_win": 57.0,
+      "avg_loss": -55.0,
+      "profit_factor": 1.5545454545454545,
+      "sharpe": 0.6450812454126625,
+      "max_drawdown": -80.0
+    },
+    "risk": {
+      "avg_position_pct": 0.17308,
+      "median_position_pct": 0.17,
+      "pct_high_risk_positions": 1.0,
+      "avg_notional": 1730.8,
+      "total_pnl": 61.0,
+      "avg_pnl": 12.2,
+      "worst_trade": -80.0,
+      "exposure_daily": 1730.8
+    },
+    "psychology": {
+      "total_trades": 5,
+      "avg_quantity": 8.2,
+      "overtrade_days_count": 0,
+      "max_trades_in_day": 1,
+      "overtrade_examples": [],
+      "revenge_trades_count": 0,
+      "revenge_examples": [],
+      "sentiment_pnl_correlation": -0.10410482126081179
+    },
+    "patterns": [
+      {
+        "_group": "AAPL::long",
+        "trades": 2,
+        "win_rate": 1.0,
+        "avg_pnl": 73.0,
+        "total_pnl": 146.0
+      },
+      {
+        "_group": "TSLA::short",
+        "trades": 1,
+        "win_rate": 1.0,
+        "avg_pnl": 25.0,
+        "total_pnl": 25.0
+      },
+      {
+        "_group": "MSFT::long",
+        "trades": 1,
+        "win_rate": 0.0,
+        "avg_pnl": -80.0,
+        "total_pnl": -80.0
+      },
+      {
+        "_group": "TSLA::long",
+        "trades": 1,
+        "win_rate": 0.0,
+        "avg_pnl": -30.0,
+        "total_pnl": -30.0
+      }
+    ]
+  },
+  "user": {
+    "label": "User Trading Journal",
+    "file": "C:\\Users\\hp\\Documents\\Trading\\Trading_Journal_Original.xlsx",
+    "trade_count": 24,
+    "date_range": {
+      "start": "2025-09-03 00:00:00",
+      "end": "2025-12-02 00:00:00"
+    },
+    "performance": {
+      "total_pnl": 0.0,
+      "total_trades": 24,
+      "win_rate": 0.0,
+      "avg_win": 0.0,
+      "avg_loss": 0.0,
+      "profit_factor": null,
+      "sharpe": null,
+      "max_drawdown": 0.0
+    },
+    "risk": {
+      "avg_position_pct": 0.0,
+      "median_position_pct": 0.0,
+      "pct_high_risk_positions": 0.0,
+      "avg_notional": 0.0,
+      "total_pnl": 0.0,
+      "avg_pnl": NaN,
+      "worst_trade": NaN,
+      "exposure_daily": 0.0
+    },
+    "psychology": {
+      "total_trades": 24,
+      "avg_quantity": NaN,
+      "overtrade_days_count": 1,
+      "max_trades_in_day": 8,
+      "overtrade_examples": [
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        },
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        },
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        },
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        },
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        },
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        },
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        },
+        {
+          "date": "2025-09-10 00:00:00",
+          "symbol": null,
+          "side": "none",
+          "entry_price": NaN,
+          "exit_price": NaN,
+          "quantity": NaN,
+          "notes": null,
+          "pnl": NaN,
+          "return_pct": NaN,
+          "holding_period_days": 0
+        }
+      ],
+      "revenge_trades_count": 0,
+      "revenge_examples": [],
+      "sentiment_pnl_correlation": null
+    },
+    "patterns": [
+      {
+        "_group": "None::none",
+        "trades": 0,
+        "win_rate": 0,
+        "avg_pnl": NaN,
+        "total_pnl": 0.0
+      }
+    ]
+  }
+}
