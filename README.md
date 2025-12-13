@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 QuantCoach - CLI Usage
 
 Quickstart
@@ -229,3 +230,6 @@ python quantcoach_cli.py --export-data processed.parquet --export-format parquet
 # Quick analysis for scripting
 
 python quantcoach_cli.py --mode quick --format csv --quiet > metrics.csv
+=======
+# QunatCoach
+>>>>>>> cf6ff5879e96dda376ec28e758194ec42dccd6db
